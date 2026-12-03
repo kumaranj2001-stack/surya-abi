@@ -102,7 +102,7 @@ export default function App() {
             Reception Invitation
           </h1>
           <p className="mb-1 font-[var(--font-display)] text-2xl font-semibold text-[#fff8ec]">
-            Dr. D. Suriyavarma
+            D. Suryavarma
           </p>
           <p className="mb-1 text-[#e6d28a] text-lg">&amp;</p>
           <p className="mb-6 font-[var(--font-display)] text-2xl font-semibold text-[#fff8ec]">
@@ -174,7 +174,7 @@ export default function App() {
               <p className="mb-1 text-xs font-semibold uppercase tracking-wider text-[#c8a84e]">Groom</p>
               <div className="mt-3 rounded-lg bg-[#7a1030]/5 py-3 px-2">
                 <p className="font-[var(--font-display)] text-2xl font-bold text-[#d4006e] sm:text-3xl">
-                  Dr. D. Suriyavarma
+                  D. Suryavarma
                 </p>
                 <p className="mt-1 text-sm font-semibold text-[#7a1030] sm:text-base">
                   B.Pharm., Pharm.D.
