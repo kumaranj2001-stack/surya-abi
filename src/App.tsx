@@ -99,7 +99,7 @@ export default function App() {
             With the Blessings of the Almighty
           </p>
           <h1 className="animate-shimmer mb-3 font-[var(--font-display)] text-3xl font-bold leading-snug sm:text-4xl">
-            Wedding Reception Invitation
+            Reception Invitation
           </h1>
           <p className="mb-1 font-[var(--font-display)] text-2xl font-semibold text-[#fff8ec]">
             Dr. D. Suriyavarma
@@ -138,7 +138,7 @@ export default function App() {
           {/* Title */}
           <div className="animate-scale-in text-center" style={{ animationDelay: "0.2s" }}>
             <h1 className="animate-shimmer mt-2 font-[var(--font-display)] text-3xl font-bold leading-snug sm:text-5xl md:text-6xl">
-              Wedding Reception Invitation
+              Reception Invitation
             </h1>
             <div className="mx-auto mt-4 max-w-2xl text-center font-[var(--font-display)] text-base italic text-[#5c0b24] sm:text-lg">
               <p>"If love and virtue are the household's pillars,</p>
@@ -158,7 +158,7 @@ export default function App() {
             </p>
             <p className="mx-auto max-w-3xl text-sm leading-relaxed text-[#2a1a10] sm:text-base">
               With great joy and the blessings of our elders, we cordially invite you to grace the
-              auspicious occasion of the <span className="font-semibold text-[#7a1030]">Wedding Reception</span> of
+              auspicious occasion of the <span className="font-semibold text-[#7a1030]">Reception</span> of
             </p>
           </div>
 
